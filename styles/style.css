@@ -157,7 +157,6 @@ a {
   flex-wrap: wrap;
   gap: 25px;
 }
-
 .lots__card-list-item {
   display: flex;
   flex: 0 0 calc((100% - 50px) / 3);
