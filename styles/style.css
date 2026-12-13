@@ -17,12 +17,12 @@ a {
 
 .header {
   align-items: center;
-  padding-block: 92px 87px;
+  padding-block: 92px 96px;
 }
 
 .header__links-list {
   display: flex;
-  gap: 32px;
+  gap: 33px;
   list-style: circle;
 }
 
@@ -47,6 +47,11 @@ a {
 .about__logo img,
 .footer__social-list img {
   display: block;
+}
+
+.header__logo img {
+  height: 105px;
+  object-fit: contain;
 }
 
 .address {
@@ -125,6 +130,8 @@ a {
 
 .bet-button {
   border: 1px solid currentColor;
+  min-width: 256px;
+  min-height: 51px;
   padding: 11px 31px;
   color: inherit;
   background: transparent;
@@ -229,6 +236,10 @@ a {
 
 .about__logo img {
   width: 148px;
+}
+
+.about__text p:first-child {
+  max-width: 688px;
 }
 
 .about__title {
